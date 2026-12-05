@@ -1,4 +1,6 @@
 # Smart Disputer
+[![Decisions dashboard](https://img.shields.io/badge/Decisions-Dashboard-blue)](https://rashad-h.app.n8n.cloud/webhook/smart-disputer-dashboard)
+[![n8n form](https://img.shields.io/badge/n8n-Form-blue)](https://rashad-h.app.n8n.cloud/form/smart-disputer)
 
 Route: Advise, reached Level 1
 Clients: Hughes Build & Renovate
@@ -49,10 +51,10 @@ Mocked by us (in `mock/`, see `mock/README.md`):
 
 ## Team
 
-- [rashad-h](https://github.com/rashad-h)
-- [brainthra](https://github.com/brainthra)
-- [N-Bhar](https://github.com/N-Bhar)
-- [tvs-ml](https://github.com/tvs-ml)
+- [rashad-h](https://github.com/rashad-h): Planning, Methodology, n8n workflow, mock files, README 
+- [brainthra](https://github.com/brainthra): Planning, Methodology, n8n workflow, mock files, README
+- [N-Bhar](https://github.com/N-Bhar): Planning, Methodology, presentation
+- [tvs-ml](https://github.com/tvs-ml): Planning, Methodology, presentation
 
 ## Credit
 
